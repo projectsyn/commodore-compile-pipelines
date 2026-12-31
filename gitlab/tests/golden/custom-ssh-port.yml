@@ -13,7 +13,7 @@
          "git config --global http.version HTTP/1.1"
       ],
       "image": {
-         "name": "docker.io/projectsyn/commodore:v1.36.1"
+         "name": "docker.io/projectsyn/commodore:v1.36.3"
       },
       "rules": [
          {
@@ -45,7 +45,7 @@
          "git config --global http.version HTTP/1.1"
       ],
       "image": {
-         "name": "docker.io/projectsyn/commodore:v1.36.1"
+         "name": "docker.io/projectsyn/commodore:v1.36.3"
       },
       "rules": [
          {
